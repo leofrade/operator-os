@@ -87,11 +87,27 @@ A number with no comparison carries no meaning. Every figure gets a prior period
 
 State the takeaway in the headline and let the chart prove it, never the reverse. One chart per page, one message per chart, annotated directly rather than left to inference. A table over about nine cells belongs in the appendix.
 
+Pick the chart by the comparison the headline makes:
+
+| Headline compares | Chart | Common mistake |
+|---|---|---|
+| Values against each other | Bar | Too many categories — keep the top five, group the rest |
+| Change over time | Line | More than three lines on one chart |
+| Parts of a whole | Stacked bar, or a pie with five slices or fewer | Pie with many thin slices |
+| Two variables | Scatter | No labels on the points that matter |
+| A sequence of steps | Flow diagram | Every step drawn, none emphasized |
+
+Strip what carries no data — borders, heavy gridlines, a legend you could replace with direct labels.
+
+**Legibility floor for projected slides.** Body text 24 pt or larger, headlines 32 pt or larger; anything smaller is a document page. Text contrast at least 4.5:1 against its background (WCAG AA). Never encode a difference in red versus green alone — add a label, shape, or position so it survives color blindness and a washed-out projector.
+
 ### Move 6 — Rehearse the questions, not the script
 
 Rehearse aloud, standing, at full speed, twice minimum. Cut to eighty percent of the slot; discussion is the part that matters and it always overruns.
 
 Then the rehearsal that matters: list the ten hardest questions, write each answer, build the appendix slide behind it. A deep appendix is what lets the main line stay short. Rehearse transitions specifically — presenters know their slides and improvise the joins, which is where arguments come apart.
+
+In the room: pause two or three seconds after each key claim instead of filling the silence; hold eye contact with one person per point rather than scanning the crowd; for remote sessions, test screen share, audio, and a PDF fallback before the call starts.
 
 ### Move 7 — Build the named variants to their own rules
 
