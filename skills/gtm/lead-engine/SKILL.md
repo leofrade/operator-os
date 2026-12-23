@@ -1,17 +1,18 @@
 ---
 name: lead-engine
 description: >-
-  Picks the one acquisition channel your stage can actually sustain, sets the
-  volume and efficiency thresholds that prove it works, and defines the bait
-  that attracts buyers instead of spectators. Trigger when pipeline is thin,
-  when deciding between outbound, content, paid, and referrals, when building a
-  lead magnet, when acquisition cost is drifting, or when someone asks why
-  traffic is up and revenue is flat.
+  Picks the one acquisition channel your stage can sustain, then runs it: B2B
+  webinars that book meetings, LinkedIn ads tests, small events and workshops.
+  Sets the volume and efficiency thresholds that prove a channel works and defines
+  bait that attracts buyers, not spectators. Trigger when planning a B2B webinar,
+  small event, or LinkedIn ads, when pipeline is thin, when choosing between outbound,
+  content, paid, and referrals, when building a lead magnet, or when traffic is up and
+  revenue is flat.
 domain: gtm
 stage: gtm
-lineage: "Alex Hormozi — *$100M Leads*"
+lineage: "Alex Hormozi — *$100M Leads*; Exit Five — practitioner sessions (channel runbooks)"
 author: Leonardo Frade
-version: 1.0
+version: 1.1
 license: CC-BY-4.0
 ---
 
@@ -48,6 +49,8 @@ Every acquisition method sits on two axes: whether the audience already knows yo
 Pick one. Running all four at partial intensity produces four inconclusive experiments. Sequence instead: warm first, because it is free and it teaches you the objection set, then whichever of the other three matches your price point and cycle length.
 
 **Decision rule:** low contract value with a self-serving buyer favors content and paid. High contract value with a named individual inside a known account list favors cold outreach with a research step. Under twenty target accounts, none of this applies — that is direct selling, not acquisition.
+
+**Once chosen, run it from the book.** Webinars are published content with a date, small events are warm outreach with a room, LinkedIn ads are paid placement. Steps, benchmarks, and stop rules for webinars, LinkedIn ads, and small events are in [`references/channel-runbooks.md`](references/channel-runbooks.md). Read only the section you need. If the request already names one of these channels, confirm the entry condition there and go straight to it.
 
 ### Move 2 — Set the volume floor before you start
 
@@ -119,5 +122,7 @@ Once a channel produces predictable output at an acceptable ratio, multiply it t
 ## Lineage
 
 The channel taxonomy and the volume discipline come from Alex Hormozi's *$100M Leads*, whose central and correct claim is that most companies have an acquisition volume problem rather than an acquisition strategy problem. The efficiency ratio and the emphasis on recovering acquisition cost quickly are his too, and are the part most often skipped.
+
+The channel runbooks draw on practitioner sessions published by Exit Five, with each speaker credited in the reference file.
 
 This version departs from the source by constraining channel choice with sales cycle and contract value rather than founder preference, and by weighting filtering over volume in lead magnet design. In enterprise sales, a free asset that attracts ten thousand of the wrong people is a liability, not a slow start.
