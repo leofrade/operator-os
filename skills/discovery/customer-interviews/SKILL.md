@@ -6,12 +6,13 @@ description: >-
   commitment. Use when planning or reviewing customer interviews, writing a
   discovery script, auditing interview notes, choosing who to talk to, deciding
   whether a problem is worth building for, or diagnosing why conversations feel
-  positive but nothing converts.
+  positive but nothing converts. Also use for win/loss analysis: finding out why
+  deals were won, lost, or cancelled by talking to the buyers.
 domain: discovery
 stage: pre-pmf
-lineage: "Rob Fitzpatrick — *The Mom Test*"
+lineage: "Rob Fitzpatrick — *The Mom Test*; Exit Five — practitioner sessions (win/loss)"
 author: Leonardo Frade
-version: 1.0
+version: 1.1
 license: CC-BY-4.0
 ---
 
@@ -31,6 +32,8 @@ license: CC-BY-4.0
 Run this when you are deciding what to build, who to sell to, or whether a problem carries budget — and the honest answer is that you are guessing. Run it before the spec, the pricing page, the first sales hire. Run it again when growth goes flat, because flat growth at small scale is usually a discovery failure in a marketing costume.
 
 **Do not run this when** the open risk is technical rather than commercial. If the question is "can this be built", conversation cannot settle it — build something disposable and measure. Skip exploratory interviews once you have paying users doing repeated work in the product: behavior outranks testimony, and interviews turn diagnostic.
+
+**If the question is why deals were won or lost,** use [`references/win-loss.md`](references/win-loss.md): a six-week sprint over decided deals, with its own script and decision table.
 
 ## The method
 
@@ -122,6 +125,6 @@ Same day, move notes somewhere searchable and tag each item: pain, goal, workaro
 
 ## Lineage
 
-These rules descend from Rob Fitzpatrick's *The Mom Test*, which made the essential point that the defect is in your questions rather than in your customers' honesty: ask about their life instead of your idea, ask about the past instead of the future, talk less. Steve Blank's insistence that founders do this personally is assumed throughout.
+These rules descend from Rob Fitzpatrick's *The Mom Test*, which made the essential point that the defect is in your questions rather than in your customers' honesty: ask about their life instead of your idea, ask about the past instead of the future, talk less. Steve Blank's insistence that founders do this personally is assumed throughout. The win/loss reference draws on practitioner sessions published by Exit Five, credited in that file.
 
 This version departs by targeting operators who already have traction and can fool themselves more elaborately — so it weights the commitment ladder, the batch stop rule, and treating an unfundable role in the room as disqualifying rather than minor.
